@@ -1,0 +1,17 @@
+# Veri ve büyük dosyalar (veri Kaggle'dan indirilir, repoya konmaz)
+data/
+chest_xray/
+results/cache_*.npz
+results/*.pt
+*.zip
+
+# Kimlik bilgileri
+kaggle.json
+.env
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
