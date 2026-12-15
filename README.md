@@ -11,11 +11,11 @@ Aynı küçük CNN'i Chest X-Ray (Pneumonia) verisinde **standart CE** (Deney 1)
 ```
 notebooks/chest_xray_ce_vs_weighted_ce.ipynb   # ana, çalıştırılabilir notebook (teslim edilecek)
 docs/01_on_plan.md                              # ön plan (EĞİTİMDEN ÖNCE doldurulur)
-docs/02_rapor_sablonu.md                        # 5 sayfalık rapor iskeleti
+docs/02_rapor.md                                # 5 sayfalık rapor taslağı ([SONUÇ] yerleri gerçek çalıştırmadan doldurulur)
 docs/03_bireysel_ek_ogrenci_A.md                # Öğrenci A'nın 1 sayfalık eki
 docs/04_bireysel_ek_ogrenci_B.md                # Öğrenci B'nin 1 sayfalık eki
 docs/05_kaynak_ve_arac_beyani.md                # kaynak ve YZ aracı beyanı
-docs/06_sunum_taslagi.md                        # 4 slayt taslağı + soru hazırlığı
+docs/06_sunum_taslagi.md                        # 4 slaytın metni + soru-cevap hazırlığı
 results/                                        # notebook'un ürettiği CSV/JSON/şekiller (model .pt ve cache commit'lenmez)
 ```
 
@@ -27,6 +27,13 @@ results/                                        # notebook'un ürettiği CSV/JSO
 Kod denemesi için `SENTETIK = True` sahte veriyle saniyeler içinde baştan sona çalışır. **Sentetik çıktılar raporda kullanılamaz.** Teslimden önce gerçek veriyle `SENTETIK = False` ve `EPOCHS = 10` ile baştan çalıştırıp **çıktılarıyla birlikte** kaydedin (yönerge: "kayıtlı hücre çıktıları").
 
 Tekrar üretilebilirlik: tohum, `results/split.csv`, `results/config.json`, `results/init_state_dict.pt` (yerelde). Aynı tohumla iki çalıştırma aynı sayıları verir (CPU'da doğrulandı; GPU'da çok küçük farklar olabilir).
+
+## Raporu PDF'e çevirme
+`[SONUÇ]` ve `[YORUM]` yerlerini doldurduktan sonra:
+```bash
+pandoc docs/02_rapor.md -o rapor.pdf --pdf-engine=xelatex -V geometry:margin=2cm -V mainfont="DejaVu Serif" --resource-path=.
+```
+Kalan yer tutucuları bulmak için: `grep -n "\[SONUÇ\|\[YORUM\|\[AD\|\[GRUP" docs/*.md`
 
 ## Görev dağılımı
 Her ikiniz de projenin **tamamından** sorumlusunuz ve sunumda kendi bölümünüz dışından soru gelebilir. Dağılım, kimin neyi *önce* yazıp diğerine açıklayacağını belirler.
