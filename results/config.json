@@ -1,0 +1,33 @@
+{
+  "CFG": {
+    "SEED": 309,
+    "IMG_SIZE": 128,
+    "VAL_ORANI": 0.15,
+    "BATCH_SIZE": 64,
+    "EPOCHS": 10,
+    "LR": 0.001,
+    "OPTIMIZER": "Adam",
+    "SECIM_OLCUTU": "val_macro_f1"
+  },
+  "SENTETIK": false,
+  "ORTAM": {
+    "python": "3.12.16",
+    "torch": "2.16.0+cpu",
+    "numpy": "2.5.5",
+    "device": "cpu",
+    "gpu": null
+  },
+  "sinif_agirlik": [
+    1.9394463300704956,
+    0.6736778616905212
+  ],
+  "normalizasyon": {
+    "ort": 0.4819830411302585,
+    "std": 0.23514877438903642
+  },
+  "n": {
+    "train": 4484,
+    "val": 748,
+    "test": 624
+  }
+}

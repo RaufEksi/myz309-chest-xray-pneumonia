@@ -1,6 +1,6 @@
 # Bireysel Çalışma Eki — Öğrenci B (en fazla 1 sayfa)
 
-**Ad Soyad / Numara:** TODO
+**Ad Soyad / Numara:** Yusuf İsmail Kesikbaş / 090230348
 **Notebook'taki seçimim** (`SECIM["B"]`): doğrulama örneği # … , fc2 satırı k = … , fc1 nöronu j = … , conv1 filtresi f = … , konum (i, j) = (… , …)
 **Kullandığım model ve kayıp:** `deney2_agirlikli_CE` (öneri) — ağırlıklı CE, `reduction="sum"` (tek örnek)
 **Sabit tutulanlar:** (örn. girdi, $\mathbf h$, fc2'nin diğer ağırlıkları …)

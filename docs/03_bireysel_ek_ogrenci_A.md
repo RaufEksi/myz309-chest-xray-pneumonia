@@ -1,6 +1,6 @@
 # Bireysel Çalışma Eki — Öğrenci A (en fazla 1 sayfa)
 
-**Ad Soyad / Numara:** TODO
+**Ad Soyad / Numara:** Rauf Ekşi / 090230305
 **Notebook'taki seçimim** (`SECIM["A"]`): doğrulama örneği # … , fc2 satırı k = … , fc1 nöronu j = … , conv1 filtresi f = … , konum (i, j) = (… , …)
 **Kullandığım model:** `deney1_standart_CE` / `deney2_agirlikli_CE`
 **Sabit tutulanlar:** (örn. girdi, diğer tüm ağırlıklar, $\mathbf h$ …)
