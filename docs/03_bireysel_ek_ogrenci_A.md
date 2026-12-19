@@ -22,6 +22,13 @@
 
 ![M1 elle hesap taraması](../results/figures/m1_elle_hesap_ogrenci_A.jpg)
 
+**M2 (`conv1` filtresi $f=0$, konum $(24,104)$):** 3×3 çapraz korelasyon $\sum (K_0 \odot X_{\text{yama}}) + b_0$ ($b_0=0.03220$), ReLU ve 2×2 MaxPool (`p1[0,12,52]`):
+- Çapraz korelasyon toplamı: $0.477713 + 0.03220 = 0.509913 \xrightarrow{\text{ReLU}} 0.509913$ (kod: `0.509988`)
+- 2×2 MaxPool $\max(0.5100, 0.4868, 0.5415, 0.5210) = 0.5415$ (kod: `0.541507`)
+- Stride/padding/filtre sayısı hazırlığı: `padding=0 → 126`, `stride=2, padding=1 → 64`, `16 filtre → conv1: 160, conv2: 2320`
+
+![M2 elle hesap taraması](../results/figures/m2_elle_hesap_ogrenci_A.jpg)
+
 ## (ii) Seçilen bir parametre için zincir kuralı ve GD güncellemesi
 $\dfrac{\partial L}{\partial W_{kj}} = \dfrac{\partial L}{\partial z_k}\cdot\dfrac{\partial z_k}{\partial W_{kj}} = \dots$
 $W^{\text{yeni}} = W - \eta\,g = \dots$  (η = …; bu düz GD adımıdır, Adam adımı değildir)
@@ -31,6 +38,9 @@ $W^{\text{yeni}} = W - \eta\,g = \dots$  (η = …; bu düz GD adımıdır, Adam
 |---|---|---|---|
 | $z_1$ (`fc2` PNEUMONIA logiti) | `0.641510` | `0.641511` | `1.20e-06` ✔ |
 | $p_1$ (Softmax) | `0.890495` | `0.890496` | `8.37e-07` ✔ |
+| $z_0^{(1)}(24,104)$ (`conv1` çıktısı) | `0.509913` | `0.509988` | `7.52e-05` ✔ |
+| $a_0^{(1)}(24,104)$ (`ReLU`) | `0.509913` | `0.509988` | `7.52e-05` ✔ |
+| $p_0^{(1)}(12,52)$ (`MaxPool 2×2`) | `0.541500` | `0.541507` | `6.77e-06` ✔ |
 
 ## (iv) Değişiklik senaryosu (Öğrenci B'den farklı)
 Öneri (A için): stride/padding/filtre sayısı değişikliğinin boyut ve parametre sayısına etkisi **veya** tek bir conv/fc ağırlığının değişmesinin çıktıya etkisi.
