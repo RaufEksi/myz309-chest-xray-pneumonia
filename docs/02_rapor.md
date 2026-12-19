@@ -1,7 +1,7 @@
 ---
 title: "Chest X-Ray Pneumonia sınıflandırmasında standart ve sınıf ağırlıklı Cross-Entropy: kritik sınıfın kaçırılması"
 subtitle: "MYZ309 Yapay Zekânın Matematiği, Güz 2026 · Dönem Projesi, Seçenek B"
-author: "Grup [GRUP KODU] · Öğrenci A: Rauf Ekşi, 090230305 · Öğrenci B: Yusuf İsmail Kesikbaş, 090230348"
+author: "Grup 1 · Öğrenci A: Rauf Ekşi, 090230305 · Öğrenci B: Yusuf İsmail Kesikbaş, 090230348"
 date: "20 Aralık 2026"
 lang: tr
 ---
@@ -127,7 +127,7 @@ Bu veri setinde kritik sınıf çoğunlukta olduğu için ters frekansla sınıf
 
 **Sınırlılıklar.** (1) **Klinik yeterlilik iddiası yoktur**; küçük bir CNN ve tek bir veri seti klinik karar için kullanılamaz. (2) Resmî hasta kimliği yoktur; dosya adından çıkarılan anahtar doğrulanmamıştır ve eğitim–test arasında 140 ortak anahtar bulunmuştur. (3) Görüntüler tek bir merkezden ve çocuk hastalardan gelir; başka cihaz, hastane ve yaş grubuna genelleme test edilmedi. (4) Eğitim (%74.2) ve test (%62.5) PNEUMONIA oranları farklıdır ve modeller doğrulamadaki NORMAL başarısını teste taşıyamamıştır (NORMAL recall 0.917–0.938 → 0.244–0.342); doğrulama kümesi resmî train'den geldiği için test dağılımını temsil etmeyebilir. (5) Tek tohum kullanıldı; sonuçların tohuma duyarlılığı ölçülmedi. (6) 128×128'e küçültme ince ayrıntıları kaybettirebilir. (7) Eğitim–doğrulama eğrilerinde belirgin aşırı öğrenme görülmemesine rağmen testte yalnızca NORMAL sınıfının karışması (`NORMAL2` önekli FP'ler), veri kaynağı/çekim farkına işaret etmektedir.
 
-**Katkı beyanı.** Öğrenci A: veri yükleme ve ayrım, referans, model ve parametre tablosu, M1–M2, rapor bölüm 1–2, slayt 1–2. Öğrenci B: kayıp ve sınıf ağırlıkları, eğitim, metrikler, eşik taraması, M3–M5, rapor bölüm 3–4, slayt 3–4. Ortak: hata analizi, M6, öngörü tablosu, sınırlılıklar. [Commit/PR bağlantıları]
+**Katkı beyanı.** Öğrenci A: veri yükleme ve ayrım, referans, model ve parametre tablosu, M1–M2, rapor bölüm 1–2, slayt 1–2. Öğrenci B: kayıp ve sınıf ağırlıkları, eğitim, metrikler, eşik taraması, M3–M5, rapor bölüm 3–4, slayt 3–4. Ortak: hata analizi, M6, öngörü tablosu, sınırlılıklar. Depo ve geçmiş: `github.com/RaufEksi/myz309-chest-xray-pneumonia` (ön plan: `9142e53` / PR #1 `28d5656`, ilk çalıştırma: `f0ee634` / PR #2 `720ffec`, yerel CPU sonuçları ve yorumlar: `95ca8b5`).
 
 **Kaynak ve araç beyanı.** Veri, kütüphaneler ve üretken YZ kullanımının ayrıntısı `docs/05_kaynak_ve_arac_beyani.md` dosyasındadır. Notebook iskeleti ve rapor taslağının yapısı YZ aracı (Claude) yardımıyla hazırlandı; tüm sayılar notebook'un gerçek çalıştırmasından alındı, elle hesaplar ve yorumlar öğrencilere aittir.
 

@@ -4,7 +4,7 @@
 
 | Öğe | İçerik |
 |---|---|
-| Grup kodu | [GRUP KODU] |
+| Grup kodu | 1 |
 | Öğrenciler | A: Rauf Ekşi, 090230305 · B: Yusuf İsmail Kesikbaş, 090230348 |
 | Konu | Seçenek B: Doğru tahmin mi, kritik sınıfı kaçırmamak mı? |
 | Veri | Chest X-Ray Images (Pneumonia), Kaggle `paultimothymooney/chest-xray-pneumonia` (Kermany ve ark., 2018). 2 sınıf: NORMAL (0), PNEUMONIA (1, kritik sınıf). Resmî klasörler: train 5216 (1341 NORMAL / 3875 PNEUMONIA), val 16 (8 / 8), test 624 (234 / 390). |
