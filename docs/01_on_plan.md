@@ -1,6 +1,4 @@
-# Ön Plan (eğitimden önce, en fazla yarım sayfa)
-
-> Bu dosya eğitimi başlatmadan önce doldurulup commit'lenir (commit tarihi kanıttır). Ninova'da ilan edilen ön plan tarihinde gönderin.
+# MYZ309 Dönem Projesi — Ön Plan
 
 | Öğe | İçerik |
 |---|---|
@@ -25,4 +23,4 @@
 ## Değişiklik kaydı (ön plandan sonra)
 | Tarih | Değişiklik | Gerekçe |
 |---|---|---|
-| | | |
+| — | Ön plan sonrasında deney düzeninde değişiklik yapılmamıştır. | — |
