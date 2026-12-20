@@ -129,7 +129,7 @@ Bu veri setinde kritik sınıf çoğunlukta olduğu için ters frekansla sınıf
 
 **Katkı beyanı.** Öğrenci A: veri yükleme ve ayrım, referans, model ve parametre tablosu, M1–M2, rapor bölüm 1–2, slayt 1–2. Öğrenci B: kayıp ve sınıf ağırlıkları, eğitim, metrikler, eşik taraması, M3–M5, rapor bölüm 3–4, slayt 3–4. Ortak: hata analizi, M6, öngörü tablosu, sınırlılıklar. Depo ve geçmiş: `github.com/RaufEksi/myz309-chest-xray-pneumonia` (ön plan: `9142e53` / PR #1 `28d5656`, ilk çalıştırma: `f0ee634` / PR #2 `720ffec`, yerel CPU sonuçları ve yorumlar: `95ca8b5`).
 
-**Kaynak ve araç beyanı.** Veri, kütüphaneler ve üretken YZ kullanımının ayrıntısı `docs/05_kaynak_ve_arac_beyani.md` dosyasındadır. Notebook iskeleti ve rapor taslağının yapısı YZ aracı (Claude) yardımıyla hazırlandı; tüm sayılar notebook'un gerçek çalıştırmasından alındı, elle hesaplar ve yorumlar öğrencilere aittir.
+**Kaynak ve araç beyanı.** Veri, kütüphaneler ve üretken YZ kullanımının ayrıntısı `docs/05_kaynak_ve_arac_beyani.md` dosyasındadır. Notebook iskeleti ve rapor taslağının yapısı YZ aracı (Claude) yardımıyla hazırlandı; tüm sayılar notebook'un gerçek çalıştırmasından alındı, elle hesaplar öğrencilere aittir, yorum metinlerinde YZ desteği alınmıştır.
 
 ## Kaynaklar
 

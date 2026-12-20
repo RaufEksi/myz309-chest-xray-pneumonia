@@ -29,7 +29,7 @@ $W_{1,10}^{\text{yeni}} = 0.208463 - 0.5 \times 2.516012 = \mathbf{-1.049543}$; 
 | $z_0^{(1)}(24,104)$ / $p_0^{(1)}(12,52)$ (`conv1` / `MaxPool`) | `0.509913` / `0.541500` | `0.509988` / `0.541507` | `7.52e-05` / `6.77e-06` ✔ |
 | $\partial L / \partial W_{1,10}$ / $W_{1,10}^{\text{yeni}}$ ($\eta=0.5$) | `2.516012` / `-1.049543` | `2.516012` (sayısal `2.516011`) / `-1.049543` | `< 1e-06` ✔ |
 
-## (iv) Değişiklik senaryosu (NB Hücre 50: $W_{1,10}$ ağırlığını $-0.25$ azaltma)
+## (iv) Değişiklik senaryosu (NB Hücre 53: $W_{1,10}$ ağırlığını $-0.25$ azaltma)
 - **Önceden tahmin:** $h_{10} = 2.82541 > 0$ olduğu için $W_{1,10}$'u $-0.25$ azaltmak $z_1$'i $\Delta z_1 = -0.25 \times 2.825 = -0.706$ düşürür ($z_0 = -1.4543$ sabit kalır); böylece $P(\text{PNEUMONIA})$ düşer, doğru sınıf `NORMAL` olasılığı artar ve CE kaybı azalır.
 - **Çalıştırılan sonuç:** $z: [-1.4543,\, 0.6415] \to [-1.4543,\, -0.0648]$; $p: [0.1095,\, 0.8905] \to [0.1995,\, 0.8005]$; CE $2.2118 \to 1.6120$.
 - **Yorum:** Tahmin birebir tuttu; $z_1$ tam beklenen $0.7063$ kadar düştü, doğru sınıf `NORMAL` olasılığı %10.95'ten %19.95'e yükseldiği için CE kaybı `0.5998` azaldı.
